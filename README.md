@@ -1,18 +1,18 @@
 # 💫 About Me:
 
-👩‍💻 Hi, I'm **Vinisha Gupta**, an MCA student at **Shri Ramdeobaba College of Engineering and Management, Nagpur**, passionate about building modern web applications and solving real-world problems through technology.
+👩‍💻 Hi, I'm **Vinisha Gupta**, an MCA graduate from **Ramdeobaba University (RBU)**, passionate about building modern web applications and solving real-world problems through technology.
 
-💼 Currently working as a **Software Developer at SmartJi Solutions** and previously worked as a **Frontend Developer Intern at BeRAM Drones - TBI**, where I developed responsive and user-friendly interfaces using modern frontend technologies.
+💼 Currently working as a **Software Developer at SmartJi Solutions** (June 2026 – Present), developing **Health Hub**—a healthcare management platform featuring hospital discovery, doctor profiles, OPD booking, admin dashboards, and staff/patient workflows. Previously worked as a **Frontend Developer Intern at BeRAM Drones - TBI** (Dec 2025 – May 2026), building **Sticktoon**, a full-stack e-commerce platform with authentication, admin/CRM dashboards, order management, Razorpay payments, Cloudinary, Brevo Email API, and an influencer affiliate system.
 
-🚀 Experienced in building **full-stack applications** using **React, Next.js, Node.js, Express.js, MongoDB, and SQL**, with hands-on experience in authentication systems, admin dashboards, payment integration, and cloud deployment.
+🚀 Experienced in building **full-stack and frontend applications** using **React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, GSAP, Node.js, Express.js, SQL, MongoDB, and PostgreSQL**, with deployment experience on **Render and Vercel**.
 
-🤖 Built projects involving **AI and Machine Learning integration**, including an AI-powered recipe platform using **PyTorch, TorchVision, and Hugging Face models** for ingredient recognition and recommendations.
+🤖 Built projects involving **AI/ML integration and interactive UI**, including **Smart Recipe Generator** (an AI-powered recipe platform using **Node.js, Express.js, MongoDB, Python, PyTorch/TorchVision, and Hugging Face** for ingredient detection and recommendations) and a **GSAP Landing Page** with scroll-triggered animations and interactive transitions.
 
-🌱 Currently learning **Cloud Technologies, DevOps fundamentals, Spring Boot, and advanced Data Structures & Algorithms** to build scalable and production-ready systems.
+🌱 Continuously expanding skills in **Java, Python, Dart, C, Data Structures & Algorithms, and UI/UX Design (Figma & Canva)** to craft scalable, intuitive, and reliable software.
 
-🎯 Interested in **Full-Stack Development, UI/UX Design, Cloud Computing, and scalable software architecture**.
+🎯 Interested in **Full-Stack Development, Frontend & UI/UX Engineering, AI-Integrated Applications, and Scalable Software Systems**.
 
-⚡ Fun fact: I enjoy transforming ideas into clean, interactive user experiences and bringing them to life through code.
+⚡ Fun fact: I enjoy turning ideas into clean, interactive user experiences—and when I'm not coding, I love bringing creative concepts to life.
 
 
 
